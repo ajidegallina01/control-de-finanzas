@@ -1,0 +1,46 @@
+FinanzasPersonales/
+├── .gitattributes
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml
+├── .gitignore
+├── app/
+│   ├── build.gradle.kts
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           ├── java/
+│           │   └── com/
+│           │       └── example/
+│           │           └── finanzaspersonales/
+│           │               ├── data/
+│           │               │   ├── FinanceData.kt
+│           │               │   └── FinanceRepository.kt
+│           │               ├── FinanceViewModel.kt
+│           │               ├── MainActivity.kt
+│           │               └── ui/
+│           │                   ├── FinanceApp.kt
+│           │                   ├── FinanceComponents.kt
+│           │                   ├── MovementEditor.kt
+│           │                   ├── OverviewScreens.kt
+│           │                   └── theme/
+│           │                       ├── Color.kt
+│           │                       ├── Theme.kt
+│           │                       └── Type.kt
+│           └── res/
+│               ├── drawable/
+│               │   └── ic_finanzas.xml
+│               └── values/
+│                   ├── strings.xml
+│                   └── themes.xml
+├── ARBOL.txt
+├── build.gradle.kts
+├── gradle/
+│   └── wrapper/
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+├── gradle.properties
+├── gradlew
+├── gradlew.bat
+├── README.md
+└── settings.gradle.kts

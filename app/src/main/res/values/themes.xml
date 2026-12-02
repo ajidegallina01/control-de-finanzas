@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.FinanzasPersonales" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F2F6F0</item>
+        <item name="android:navigationBarColor">#103C31</item>
+        <item name="android:windowBackground">#F2F6F0</item>
+    </style>
+</resources>
